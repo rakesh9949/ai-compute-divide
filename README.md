@@ -4,7 +4,7 @@ Interactive D3.js dashboard built for CSCE 5320 Scientific Data Visualization at
 
 It looks at how cloud GPU prices and the 2023-24 GPU shortage (2020-2026) relate to who publishes compute-heavy AI research: industry versus universities, and which countries.
 
-**Open the dashboard:** download `index.html` and open it in a browser (data and the world map are embedded; D3 v7 and TopoJSON load from cdnjs/jsdelivr).
+**Live dashboard:** https://rakesh9949.github.io/ai-compute-divide/ (or download `index.html` and open it in a browser; data and the world map are embedded, and D3 v7 and TopoJSON load from cdnjs/jsdelivr).
 
 ## Research questions
 
